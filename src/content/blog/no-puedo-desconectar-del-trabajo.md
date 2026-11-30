@@ -33,7 +33,7 @@ En el trabajo sabes quién eres. Eres el que resuelve, el que cumple y el que pu
 
 Por eso cuesta tanto quedarse quieto. A mucha gente le da miedo un rato a solas consigo misma sin nada que hacer. Enciende la tele nada más llegar o coge el móvil en cuanto hay un silencio. El trabajo cumple la misma función y además te da prestigio.
 
-A mí me pasó con muchas cosas. Tenía un vacío que no sabía expresar, así que lo evadía. Primero con la comida. Después con el deporte, donde lo que buscaba era que me reconocieran. Hoy sé que el trabajo sirve para lo mismo que la comida, las compras o las parejas. Cambia aquello que usas. Lo que hay debajo es lo mismo.
+A mí me pasó con muchas cosas. Tenía un vacío que no sabía expresar, así que lo evadía. Hoy sé que el trabajo sirve para lo mismo que la comida, las compras o las parejas. Te ayuda a no sentir ese vacío durante un rato. Puedes cambiar el trabajo por otra cosa y el vacío sigue ahí.
 
 Esto no quiere decir que esté mal que te guste tu trabajo. Puedes disfrutar mucho de lo que haces. La diferencia está en lo que pasa cuando paras. Si puedes cerrar el portátil cuando decides y estar tranquilo en casa, el trabajo te gusta. Si al parar aparecen la inquietud, el mal humor o una sensación de vacío, el trabajo te está sirviendo para no sentir.
 
@@ -49,11 +49,11 @@ Hay tres formas de no sentir lo que te incomoda. Puedes aguantarlo y empujarlo h
 
 Llegas a casa y el cuerpo está en el salón pero la cabeza sigue en la oficina. Muchas veces lo único que consigue cortar es algo de fuera. Una copa, la tele de fondo, el móvil hasta tarde o picar algo en la cocina sin hambre. Eso no te desconecta. Solo cambia un ruido por otro.
 
-Desconectar de verdad es dejar de huir durante un rato. Por eso al principio no sienta bien. Cuando paras aparece todo lo que el trabajo tapaba. Si no sabes que va a pasar, vuelves corriendo al correo.
+Desconectar de verdad es dejar de huir durante un rato. Por eso al principio no sienta bien. Cuando paras empiezas a notar todo lo que el trabajo no te dejaba sentir. Si no sabes que va a pasar, vuelves corriendo al correo.
 
 ## No puedo dormir pensando en el trabajo
 
-Por la noche ya no tienes nada con qué taparlo. No hay reuniones ni mensajes. Tu cabeza aprovecha y pone encima de la mesa todo lo pendiente. Lo que de verdad te mantiene despierto es el miedo que hay debajo de esas listas.
+Por la noche ya no tienes nada con qué distraerte. No hay reuniones ni mensajes. Tu cabeza aprovecha y pone encima de la mesa todo lo pendiente. Lo que de verdad te mantiene despierto no es la lista de pendientes. Es el miedo a no estar a la altura.
 
 Si te despiertas y empiezas a repasar, no pelees con los pensamientos. Fíjate en qué sientes en el cuerpo mientras piensas. Casi siempre hay una tensión en el pecho o en el estómago. Quédate con esa sensación sin hacer nada con ella. Los pensamientos se calman cuando dejas de alimentar el miedo que los mueve.
 
