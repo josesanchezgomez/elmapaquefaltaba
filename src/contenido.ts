@@ -1001,7 +1001,10 @@ export const SEO = {
   portada: {
     // José, 02/10: más corto, para que la pestaña no lo corte sin sentido.
     // José, 14/10: la marca delante, para la búsqueda «el mapa que faltaba».
-    titulo: 'El mapa que faltaba · ¿Por qué repites patrones?',
+    // José, 30/11: detrás de la marca, su frase para tocar fibra (PER-D-162), para que
+    // quien lo lee en Google se reconozca. «¿Por qué repites patrones?» se queda para
+    // el artículo de patrones y la portada ya no habla de eso.
+    titulo: 'El mapa que faltaba · Cumples con todos menos contigo',
     descripcion:
       // José, 01/10: la síntesis del v23 y el v24 (las dos enteras pasan de 300
       // caracteres y Google corta hacia los 155). José, 04/10 (v30): empieza por la
