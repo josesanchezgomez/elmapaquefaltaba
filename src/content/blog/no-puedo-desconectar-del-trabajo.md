@@ -33,7 +33,7 @@ En el trabajo sabes quién eres. Eres el que resuelve, el que cumple y el que pu
 
 Por eso cuesta tanto quedarse quieto. A mucha gente le da miedo un rato a solas consigo misma sin nada que hacer. Enciende la tele nada más llegar o coge el móvil en cuanto hay un silencio. El trabajo cumple la misma función y además te da prestigio.
 
-A mí me pasó con muchas cosas. Tenía un vacío que no sabía expresar, así que lo evadía. Primero con la comida. Después con el deporte, donde lo que buscaba era que me reconocieran. Hoy sé que el trabajo sirve para lo mismo que la comida, las compras o las parejas. Cambia aquello que usas. Lo que hay debajo es lo mismo.
+A mí me pasó con muchas cosas. Tenía un vacío que no sabía expresar, así que lo evadía. Hoy sé que el trabajo sirve para lo mismo que la comida, las compras o las parejas. Cambia aquello que usas. Lo que hay debajo es lo mismo.
 
 Esto no quiere decir que esté mal que te guste tu trabajo. Puedes disfrutar mucho de lo que haces. La diferencia está en lo que pasa cuando paras. Si puedes cerrar el portátil cuando decides y estar tranquilo en casa, el trabajo te gusta. Si al parar aparecen la inquietud, el mal humor o una sensación de vacío, el trabajo te está sirviendo para no sentir.
 
