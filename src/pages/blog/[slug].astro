@@ -13,6 +13,7 @@
 import Base from '../../layouts/Base.astro';
 import FotoFondo from '../../components/FotoFondo.astro';
 import Video from '../../components/Video.astro';
+import EsquemaHuida from '../../components/EsquemaHuida.astro';
 import { render } from 'astro:content';
 import { ACCION, BLOG } from '../../contenido';
 import { FONDOS } from '../../consts';
@@ -28,6 +29,12 @@ const { a } = Astro.props as { a: Articulo };
 const { Content } = await render(a);
 const d = a.data;
 const fecha = d.fecha.toISOString().slice(0, 10);
+// 27/11: si el artículo lleva un esquema, el texto se parte en la marca
+// <!-- esquema --> y el dibujo va en medio. Los demás artículos se pintan
+// igual que siempre (<Content />).
+const MARCA_ESQUEMA = '<!-- esquema -->';
+const html = a.rendered?.html ?? '';
+const partes = d.esquema && html.includes(MARCA_ESQUEMA) ? html.split(MARCA_ESQUEMA) : null;
 ---
 
 <Base
@@ -66,9 +73,24 @@ const fecha = d.fecha.toISOString().slice(0, 10);
 
   <article class="banda banda--papel" aria-labelledby="t-articulo">
     <div class="envoltorio">
-      <div class="articulo">
-        <Content />
-      </div>
+      {
+        partes ? (
+          <>
+            <div class="articulo">
+              <Fragment set:html={partes[0]} />
+            </div>
+            {/* El esquema sale de la columna de lectura: ocupa lo que necesita. */}
+            {d.esquema === 'circulo' && <EsquemaHuida />}
+            <div class="articulo">
+              <Fragment set:html={partes.slice(1).join('')} />
+            </div>
+          </>
+        ) : (
+          <div class="articulo">
+            <Content />
+          </div>
+        )
+      }
     </div>
   </article>
 

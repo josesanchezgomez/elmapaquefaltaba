@@ -1,0 +1,420 @@
+---
+/**
+ * EL CICLO DEL ESCAPE EMOCIONAL (30/11, José: «replica lo que te pasé»). La
+ * infografía que pasó José, tal cual: sus bloques, sus títulos y sus listas,
+ * dibujada por nosotros. Solo cambian tres cosas, por sus reglas:
+ *   · el título dice «patrón» y no «adicción» (José, 27/11);
+ *   · en las vías saludables, «Acompañamiento» en lugar de «Terapia y
+ *     psicología» (regla de autoridad del 25/11: no se recomienda a otros);
+ *   · sin la línea de fuentes ni la firma de la cuenta (sin citas).
+ *
+ * Todo es texto de verdad (HTML): se lee, lo lee Google y lo lee el lector de
+ * pantalla. Las flechas son dibujo y van ocultas.
+ *
+ *   Escritorio: cinco columnas como la infografía, con la vuelta por debajo.
+ *   Móvil: de arriba abajo, primero la huida y su vuelta, después la vía sana.
+ */
+const TITULO = { principal: 'Así empieza un patrón', sub: 'El ciclo del escape emocional' };
+const BASE = { titulo: 'Factores de base', lista: ['Trauma / Genética / Historia familiar'], pie: 'Vulnerabilidad' };
+const MALESTAR = {
+  titulo: 'Malestar emocional',
+  sub: 'Emociones difíciles',
+  lista: ['Soledad', 'Aburrimiento', 'Inseguridad', 'Agobio', 'Estrés', 'Vacío', 'Miedo', 'Desgana', 'Falta de fuerzas'],
+};
+const SANA = {
+  titulo: 'Vías saludables',
+  sub: 'Afrontamiento',
+  lista: ['Acompañamiento', 'Ejercicio físico', 'Vínculos', 'Expresión creativa', 'Autorregulación'],
+};
+const HUIDA = {
+  titulo: 'Conductas de huida',
+  sub: 'Evasión desadaptativa',
+  lista: ['Consumo de alcohol o drogas', 'Comer compulsivo', 'Sexo o porno', 'Agresividad', 'Apuestas', 'Dependencia emocional', 'Videojuegos', 'Móvil · Redes', 'Compras · Mentira'],
+};
+const EFECTO_SANA = { titulo: 'Cómo te hace sentir', momento: ['Esfuerzo'], tiempo: ['Libertad y bienestar'], pie: 'Fomenta resiliencia y reduce la vulnerabilidad' };
+const EFECTO_HUIDA = {
+  titulo: '¿Cómo te hace sentir el escape?',
+  momentoSub: 'Alivio inmediato',
+  tiempoSub: 'Consecuencias',
+  momento: ['Subidón', 'Alivio', 'Compañía', 'Fuerza', 'Seguridad', 'Aceptación'],
+  tiempo: ['Sin esperanza', 'Estrés', 'Ansiedad', 'Soledad', 'Sin fuerzas', 'Inseguridad', 'Culpa'],
+};
+const VUELTA = 'Ciclo de retroalimentación: el malestar aumenta y se cronifica';
+
+/** Una flecha recta de (x1,y1) a (x2,y2) en una caja de 60 × 60. */
+const flecha = (x1: number, y1: number, x2: number, y2: number) => {
+  const a = Math.atan2(y2 - y1, x2 - x1);
+  const l = 10;
+  const p = (d: number) => `${(x2 - l * Math.cos(a + d)).toFixed(1)} ${(y2 - l * Math.sin(a + d)).toFixed(1)}`;
+  return { linea: `M${x1} ${y1}L${x2} ${y2}`, punta: `M${p(0.5)}L${x2} ${y2}L${p(-0.5)}` };
+};
+const SUBE = flecha(6, 54, 52, 8);
+const BAJA = flecha(6, 6, 52, 52);
+const DERECHA = flecha(4, 30, 56, 30);
+---
+
+<figure class="esquema" aria-labelledby="esquema-titulo">
+  <figcaption id="esquema-titulo" class="esquema__titulo">
+    {TITULO.principal}
+    <span class="esquema__sub">{TITULO.sub}</span>
+  </figcaption>
+
+  <div class="esquema__mapa">
+    <section class="e-caja e-base" aria-label={BASE.titulo}>
+      <h3>{BASE.titulo}</h3>
+      <ul>{BASE.lista.map((x) => <li>{x}</li>)}</ul>
+      <p class="e-base__pie"><span aria-hidden="true">↓</span> {BASE.pie}</p>
+    </section>
+
+    <section class="e-caja e-malestar" aria-label={MALESTAR.titulo}>
+      <h3>{MALESTAR.titulo}</h3>
+      <p class="e-sub">{MALESTAR.sub}</p>
+      <ul class="e-puntos">{MALESTAR.lista.map((x) => <li>{x}</li>)}</ul>
+    </section>
+
+    <svg class="e-flecha e-flecha--sube e-sana-color" viewBox="0 0 60 60" aria-hidden="true">
+      <path d={SUBE.linea} /><path d={SUBE.punta} />
+    </svg>
+    <svg class="e-flecha e-flecha--baja e-huida-color" viewBox="0 0 60 60" aria-hidden="true">
+      <path d={BAJA.linea} /><path d={BAJA.punta} />
+    </svg>
+
+    <section class="e-caja e-via e-via--sana" aria-label={SANA.titulo}>
+      <h3>{SANA.titulo}</h3>
+      <p class="e-sub">{SANA.sub}</p>
+      <ul class="e-puntos">{SANA.lista.map((x) => <li>{x}</li>)}</ul>
+    </section>
+
+    <section class="e-caja e-via e-via--huida" aria-label={HUIDA.titulo}>
+      <h3>{HUIDA.titulo}</h3>
+      <p class="e-sub">{HUIDA.sub}</p>
+      <ul class="e-puntos">{HUIDA.lista.map((x) => <li>{x}</li>)}</ul>
+    </section>
+
+    <svg class="e-flecha e-flecha--a-sana e-sana-color" viewBox="0 0 60 60" aria-hidden="true">
+      <path d={DERECHA.linea} /><path d={DERECHA.punta} />
+    </svg>
+    <svg class="e-flecha e-flecha--a-huida e-huida-color" viewBox="0 0 60 60" aria-hidden="true">
+      <path d={DERECHA.linea} /><path d={DERECHA.punta} />
+    </svg>
+
+    <section class="e-caja e-efecto e-efecto--sana" aria-label={`${EFECTO_SANA.titulo}: ${SANA.titulo.toLowerCase()}`}>
+      <h3>{EFECTO_SANA.titulo}:</h3>
+      <div class="e-tiempos">
+        <div>
+          <p class="e-cuando">Al momento</p>
+          <ul>{EFECTO_SANA.momento.map((x) => <li>{x}</li>)}</ul>
+        </div>
+        <span class="e-tiempos__flecha" aria-hidden="true">→</span>
+        <div>
+          <p class="e-cuando">Con el tiempo</p>
+          <ul>{EFECTO_SANA.tiempo.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      </div>
+      <p class="e-efecto__pie"><span aria-hidden="true">↺</span> {EFECTO_SANA.pie}</p>
+    </section>
+
+    <section class="e-caja e-efecto e-efecto--huida" aria-label={EFECTO_HUIDA.titulo}>
+      <h3>{EFECTO_HUIDA.titulo}</h3>
+      <div class="e-tiempos">
+        <div>
+          <p class="e-cuando">Al momento <span>{EFECTO_HUIDA.momentoSub}</span></p>
+          <ul>{EFECTO_HUIDA.momento.map((x) => <li>{x}</li>)}</ul>
+        </div>
+        <span class="e-tiempos__flecha" aria-hidden="true">→</span>
+        <div>
+          <p class="e-cuando">Con el tiempo <span>{EFECTO_HUIDA.tiempoSub}</span></p>
+          <ul>{EFECTO_HUIDA.tiempo.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="e-vuelta">
+      <span class="e-vuelta__linea" aria-hidden="true"></span>
+      <p class="e-vuelta__texto">{VUELTA}</p>
+    </div>
+  </div>
+</figure>
+
+<style>
+  .esquema {
+    --sana: #1f5f61;
+    --sana-claro: #e8f5f5;
+    --sana-trazo: #5fb3b6;
+    --huida: #a3482a;
+    --huida-claro: #fbefea;
+    --huida-trazo: #d98a6c;
+    max-width: 1120px;
+    margin: 40px auto 36px;
+    padding: clamp(20px, 3vw, 40px);
+    background: #fff;
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+    color: var(--color-tinta-2);
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .esquema__titulo {
+    margin-bottom: 28px;
+    color: var(--color-tinta);
+    font: 600 clamp(22px, 18px + 1vw, 30px) / 1.2 var(--font-display);
+    text-align: center;
+  }
+
+  .esquema__sub {
+    display: block;
+    margin-top: 4px;
+    color: var(--color-tinta-2);
+    font: italic 400 clamp(18px, 15px + 0.8vw, 24px) / 1.3 var(--font-display);
+  }
+
+  .esquema h3 {
+    margin: 0;
+    color: var(--color-tinta);
+    font: 600 16px / 1.3 var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+
+  .esquema ul {
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .esquema li + li {
+    margin-top: 2px;
+  }
+
+  .e-puntos li::before {
+    content: '•';
+    margin-right: 8px;
+    color: currentColor;
+    opacity: 0.6;
+  }
+
+  .e-sub {
+    margin: 2px 0 0;
+    font-style: italic;
+    font-size: 14px;
+  }
+
+  .e-caja {
+    padding: 16px 18px;
+    border-radius: var(--radio);
+  }
+
+  .e-base {
+    background: #f4f2ed;
+  }
+
+  .e-base__pie {
+    margin: 10px 0 0;
+    color: var(--color-tinta);
+    font-weight: 600;
+  }
+
+  .e-malestar {
+    background: #f4f2ed;
+    border: 2px solid var(--color-tinta);
+  }
+
+  .e-etiqueta {
+    display: inline-block;
+    margin: 0 0 8px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    color: #fff;
+    font: 600 12px / 1.6 var(--font-cuerpo);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .e-via--sana,
+  .e-efecto--sana {
+    background: var(--sana-claro);
+  }
+
+  .e-via--sana .e-etiqueta {
+    background: var(--sana);
+  }
+
+  .e-via--huida,
+  .e-efecto--huida {
+    background: var(--huida-claro);
+  }
+
+  .e-via--huida .e-etiqueta {
+    background: var(--huida);
+  }
+
+  .e-via--sana h3,
+  .e-efecto--sana h3,
+  .e-efecto--sana .e-cuando {
+    color: var(--sana);
+  }
+
+  .e-via--huida h3,
+  .e-efecto--huida h3,
+  .e-efecto--huida .e-cuando {
+    color: var(--huida);
+  }
+
+  .e-tiempos {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .e-tiempos__flecha {
+    padding-top: 2px;
+    font-size: 20px;
+    line-height: 1;
+  }
+
+  .e-cuando {
+    margin: 0;
+    font: 600 14px / 1.3 var(--font-display);
+  }
+
+  .e-cuando span {
+    display: block;
+    font: italic 400 13px / 1.3 var(--font-cuerpo);
+    color: var(--color-tinta-2);
+  }
+
+  .e-efecto__pie {
+    margin: 12px 0 0;
+    color: var(--sana);
+    font-weight: 600;
+  }
+
+  .e-flecha {
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .e-sana-color {
+    stroke: var(--sana-trazo);
+  }
+
+  .e-huida-color {
+    stroke: var(--huida-trazo);
+  }
+
+  .e-vuelta__texto {
+    margin: 0;
+    color: var(--huida);
+    font: italic 500 15px / 1.4 var(--font-display);
+    text-align: center;
+  }
+
+  /* ── Móvil: de arriba abajo ── */
+  .esquema__mapa {
+    display: grid;
+    gap: 14px;
+  }
+
+  .e-flecha--sube,
+  .e-flecha--baja,
+  .e-flecha--a-sana,
+  .e-flecha--a-huida {
+    display: none;
+  }
+
+  .e-vuelta__linea {
+    display: none;
+  }
+
+  @media (max-width: 899.98px) {
+    /* En el móvil: lo que traes, lo que incomoda, el camino de huir con su
+       factura y su vuelta, y después el camino de quedarte. */
+    .e-base { order: 1; }
+    .e-malestar { order: 2; }
+    .e-via--huida { order: 3; }
+    .e-efecto--huida { order: 4; }
+    .e-vuelta { order: 5; }
+    .e-via--sana { order: 6; }
+    .e-efecto--sana { order: 7; }
+
+    .e-via--sana {
+      margin-top: 18px;
+    }
+
+    .e-vuelta {
+      padding: 10px 0 4px;
+      border-top: 2px dashed var(--huida-trazo);
+    }
+  }
+
+  /* ── Escritorio: como la infografía ── */
+  @media (min-width: 900px) {
+    .esquema__mapa {
+      grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1.15fr) 56px minmax(0, 1.35fr);
+      grid-template-areas:
+        'base  .    sana   f3  efsana'
+        'mal   f1   sana   f3  efsana'
+        'mal   f2   huida  f4  efhuida'
+        'vuelta vuelta vuelta vuelta vuelta';
+      grid-template-rows: auto auto auto auto;
+      column-gap: 8px;
+      row-gap: 16px;
+      align-items: center;
+    }
+
+    .e-base { grid-area: base; align-self: end; }
+    .e-malestar { grid-area: mal; }
+    .e-via--sana { grid-area: sana; }
+    .e-via--huida { grid-area: huida; }
+    .e-efecto--sana { grid-area: efsana; }
+    .e-efecto--huida { grid-area: efhuida; }
+    .e-vuelta { grid-area: vuelta; }
+
+    .e-flecha {
+      display: block;
+      width: 56px;
+      height: 56px;
+    }
+    .e-flecha--sube { grid-area: f1; align-self: end; }
+    .e-flecha--baja { grid-area: f2; align-self: start; }
+    .e-flecha--a-sana { grid-area: f3; }
+    .e-flecha--a-huida { grid-area: f4; }
+
+    .e-etiqueta {
+      display: none;
+    }
+
+    /* La vuelta: sale de debajo de «Con el tiempo» y vuelve a «Algo te
+       incomoda», por debajo de todo, con su punta hacia arriba. */
+    .e-vuelta {
+      position: relative;
+      padding-top: 30px;
+    }
+
+    .e-vuelta__linea {
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 12%;
+      height: 26px;
+      border: 2px solid var(--huida-trazo);
+      border-top: 0;
+      border-radius: 0 0 22px 22px;
+    }
+
+    .e-vuelta__linea::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -8px;
+      border: 7px solid transparent;
+      border-bottom: 10px solid var(--huida-trazo);
+      border-top: 0;
+    }
+  }
+</style>
