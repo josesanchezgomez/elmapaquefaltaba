@@ -1,8 +1,8 @@
 ---
 titulo: 'Cómo soltar el control de todo (y por qué te cuesta tanto)'
 tituloSeo: 'Cómo soltar el control de todo'
-descripcion: 'Necesitas controlarlo todo porque debajo hay un miedo que nadie te explicó. De dónde sale, qué le hace a tu pareja y cómo soltar el control paso a paso.'
-resumen: 'Revisas, anticipas y te cuesta delegar. Aun así no descansas. Debajo de esa necesidad de controlarlo todo hay un miedo. Te cuento de dónde sale y cómo soltarlo.'
+descripcion: 'Necesitas controlarlo todo porque tienes un miedo que nadie te explicó. De dónde sale, qué le hace a tu pareja y cómo soltar el control paso a paso.'
+resumen: 'Revisas, anticipas y te cuesta delegar. Aun así no descansas. Esa necesidad de controlarlo todo nace de un miedo. Te cuento de dónde sale y cómo soltarlo.'
 fecha: 2026-10-06
 actualizado: 2026-11-25
 borrador: false
@@ -12,19 +12,19 @@ Soltar el control es dejar de vivir pendiente de todo lo que puede salir mal sin
 
 Seguramente te suena. Miras el correo antes de dormir. Repasas la reunión de mañana tres veces. Te cuesta no corregir a quien hace algo a su manera. Delegar te inquieta porque nadie lo hace como tú. Lo tienes todo atado y aun así no descansas. Sientes que si aflojas un segundo algo se viene abajo.
 
-Debajo de todo eso hay miedo. Casi nadie te ha explicado de dónde sale.
+Todo eso nace del miedo. Casi nadie te ha explicado de dónde sale.
 
 ## Por qué necesitas controlarlo todo
 
 Tu mente está hecha para sobrevivir. Por eso trata el miedo como algo especial. Lo relaciona con seguir vivo.
 
-Casi todos vivimos con tanto miedo que la vida entera se convierte en un sistema para tenerlo a raya. Hay quien lo tapa con trabajo. Hay quien lo ahoga con ruido o con pantallas. Otros intentan controlar todo lo que pasa a su alrededor. Si estás leyendo esto seguramente es tu caso.
+Casi todos vivimos con tanto miedo que la vida entera se convierte en un sistema para tenerlo a raya. Hay quien se llena de trabajo para no notarlo. Hay quien lo ahoga con ruido o con pantallas. Otros intentan controlar todo lo que pasa a su alrededor. Si estás leyendo esto seguramente es tu caso.
 
 El problema es que tu mente se equivoca de objetivo. Se agarra a lo que cree que te mantiene a salvo y no a lo que de verdad lo hace. Por eso mirar el correo a las once de la noche se vive como algo de vida o muerte aunque no lo sea.
 
 Casi siempre es algo aprendido. En algún momento adelantarte a todo te evitó un disgusto o una bronca. Tu mente lo guardó como regla y desde entonces lo aplica a todo. Tu mente va guardando reglas así para sobrevivir y las sigue aplicando aunque ya no te hagan falta.
 
-## El miedo que hay debajo del control
+## El miedo que te lleva a controlarlo todo
 
 Lo que te altera no es lo que pasa. Es lo que sientes sobre lo que pasa. Un retraso o un correo sin respuesta no significan nada hasta que tu miedo les pone encima una amenaza.
 
