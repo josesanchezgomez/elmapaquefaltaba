@@ -33,9 +33,9 @@ Si lo que buscas no está fuera, ¿por qué no paras de buscar? Porque parar da 
 
 Yo lo viví así durante años. Cumplí el plan con sufrimiento y esfuerzo. Carrera, trabajo, casa, coche y pareja. Aun así transité un vacío que no sabía expresar. Cada meta a la que llegaba me traía frustración porque no me daba paz ni felicidad. Siempre tenía el mismo pensamiento. Cuando consiga el siguiente objetivo estaré bien.
 
-Cuando algo te incomoda por dentro tienes tres maneras de no sentirlo. Puedes aguantarlo y empujarlo hacia abajo. Puedes soltarlo encima de los tuyos con un estallido. La tercera es escapar. Es la que mejor se disimula porque está bien vista. Trabajas más, viajas, compras, comes de más o no sueltas el móvil.
+Cuando algo te incomoda por dentro tienes tres maneras de no sentirlo. Puedes aguantarlo y hacer como si no pasara nada. Puedes soltarlo encima de los tuyos con un estallido. La tercera es escapar. Es la que mejor se disimula porque está bien vista. Trabajas más, viajas, compras, comes de más o no sueltas el móvil.
 
-Cuanto más tienes más fácil es escapar. Siempre hay un objetivo nuevo, una cena o una pantalla. Lo que sientes se queda debajo esperando. Ese vacío que no sabes explicar es todo lo que llevas años sin querer sentir. Ningún dinero lo compensa.
+Cuanto más tienes más fácil es escapar. Siempre hay un objetivo nuevo, una cena o una pantalla. Lo que sientes no se va. Se queda esperando a que pares. Ese vacío que no sabes explicar es todo lo que llevas años sin querer sentir. Ningún dinero lo compensa.
 
 ## Me siento vacío aunque no me falte nada
 

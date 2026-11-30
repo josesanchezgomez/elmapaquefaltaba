@@ -43,7 +43,7 @@ Tu cabeza sigue en el trabajo aunque ya hayas salido. Pensar es una manera de no
 
 Yo aprendí muy pronto ese camino. Hacer más y conseguir más para sentirme orgulloso de mí mismo. Parar no entraba en el plan. Tenía grabado que un hombre no expresa vulnerabilidad ni siente miedo. Así que llenaba cada hueco con algo que hacer. Durante años lo llamé ser trabajador.
 
-Hay tres formas de no sentir lo que te incomoda. Puedes aguantarlo y empujarlo hacia abajo. Puedes soltarlo encima de los tuyos con un estallido. También puedes escapar. El trabajo es la forma de escapar mejor vista que existe. Nadie te va a reprochar que trabajes demasiado. Te van a felicitar.
+Hay tres formas de no sentir lo que te incomoda. Puedes aguantarlo y hacer como si no pasara nada. Puedes soltarlo encima de los tuyos con un estallido. También puedes escapar. El trabajo es la forma de escapar mejor vista que existe. Nadie te va a reprochar que trabajes demasiado. Te van a felicitar.
 
 ## Cómo desconectar del trabajo al llegar a casa
 
