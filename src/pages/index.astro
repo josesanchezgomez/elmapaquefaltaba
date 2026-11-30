@@ -11,7 +11,7 @@
  *   3 · Sus párrafos y el lema, junto a su foto (camisa verde). · papel
  *   6 · ¿Cuánto de lo que haces…? (los puntos, con su círculo). · salvia
  *   7 · El giro.                                              · papel
- *   8 · #mapa: el bucle a un lado y el texto al otro.         · salvia
+ *   8 · #mapa: el texto y debajo el círculo de la huida.     · salvia
  * 4-5 · El manifiesto y la cita de Jung, una sola pausa (tras el bucle desde
  *       el 05/10, José).                                      · turquesa
  *   9 · El puente y «Yo fui mi primer caso», con el mirador.  · salvia
@@ -26,7 +26,7 @@ import Base from '../layouts/Base.astro';
 import FotoFondo from '../components/FotoFondo.astro';
 import Icono from '../components/Icono.astro';
 import Redes from '../components/Redes.astro';
-import Bucle from '../components/Bucle.astro';
+import EsquemaHuida from '../components/EsquemaHuida.astro';
 import Video from '../components/Video.astro';
 import Caminos from '../components/Caminos.astro';
 import Frecuentes from '../components/Frecuentes.astro';
@@ -143,22 +143,22 @@ const unoAUno = CAMINOS.lista[0];
     </div>
   </section>
 
-  {/* ═══ 8 · EL MAPA: el bucle a un lado, el texto al otro ═══ */}
+  {/* ═══ 8 · EL MAPA: el texto y debajo el círculo de la huida ═══
+       30/11 (José): el esquema de dos caminos sustituye al bucle dibujado a
+       mano (Bucle.astro se queda en el proyecto, sin usar aquí). */}
   <section class="banda banda--salvia" id="mapa" aria-labelledby="t-mapa">
-    <div class="envoltorio partida">
-      <div class="partida__foto caja bucle-caja">
-        {/* Una sola variante: en la v6 el bucle va en su caja, sin el riel del
-            móvil de la v4, y la del escritorio cabe entera en el móvil. */}
-        <Bucle variante="escritorio" />
+    <div class="envoltorio">
+      <div class="cabeza-seccion">
+        <h2 id="t-mapa" set:html={atarCortas(MAPA.titulo)} />
       </div>
-      <div class="partida__texto">
-        <h2 id="t-mapa" class="raya raya--izquierda" set:html={atarCortas(MAPA.titulo)} />
+      <div class="columna mapa__texto">
         {MAPA.parrafos.map((p) => <p set:html={negritas(p)} />)}
-        {/* Auditoría UX 05/10: justo tras el bucle el visitante ya se ha reconocido;
-             la acción pasa de enlace a botón (el mismo texto, con más peso). */}
-        <div class="acciones">
-          <BotonWhatsApp texto={ACCION.whatsapp} clase="boton" />
-        </div>
+      </div>
+      <EsquemaHuida />
+      {/* Auditoría UX 05/10: justo tras el esquema el visitante ya se ha
+           reconocido; la acción es un botón. */}
+      <div class="acciones acciones--centro">
+        <BotonWhatsApp texto={ACCION.whatsapp} clase="boton" />
       </div>
     </div>
   </section>
@@ -479,9 +479,9 @@ const unoAUno = CAMINOS.lista[0];
     text-align: center;
   }
 
-  /* ── 8 · El bucle, en su caja ── */
-  .bucle-caja {
-    padding: clamp(12px, 2vw, 28px);
+  /* ── 8 · El mapa: el texto en su columna y el esquema a lo ancho ── */
+  .mapa__texto > * + * {
+    margin-top: 14px;
   }
 
   .solo-escritorio {
@@ -495,19 +495,6 @@ const unoAUno = CAMINOS.lista[0];
     .solo-escritorio {
       display: block;
     }
-  }
-
-  /* En la v4, en el móvil, el bucle se salía hasta los bordes de la pantalla:
-     aquí va entero dentro de su caja. */
-  .bucle-caja :global(.bucle) {
-    width: 100%;
-    margin: 0;
-  }
-
-  /* El bucle de la v4 trae su entrada y su riel (del diseño anterior): aquí sobran. */
-  .bucle-caja :global(.bucle__entrada),
-  .bucle-caja :global(.bucle__riel) {
-    display: none;
   }
 
   /* ── 9 · Quién ── */

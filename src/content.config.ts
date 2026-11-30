@@ -29,6 +29,9 @@ const blog = defineCollection({
     /** El vídeo del que sale (id de YouTube, en VIDEOS de consts.ts). */
     video: z.string().optional(),
     borrador: z.boolean().default(false),
+    /** 27/11: un esquema nuestro dentro del texto. Va donde el artículo tenga
+        la marca <!-- esquema --> (solo «circulo», el círculo de la huida). */
+    esquema: z.enum(['circulo']).optional(),
   }),
 });
 
