@@ -260,7 +260,8 @@ const unoAUno = CAMINOS.lista[0];
     <div class="envoltorio">
       <div class="cabeza-seccion">
         <h2 id="t-canal" set:html={atarCortas(CANAL.titulo)} />
-        {CANAL.parrafos.map((p) => <p class:list={{ fuerte: esFuerte(p) }} set:html={negritas(p)} />)}
+        {/* data-nosnippet (José, 30/11): Google no saca estos párrafos como resumen de la portada. */}
+        {CANAL.parrafos.map((p) => <p data-nosnippet class:list={{ fuerte: esFuerte(p) }} set:html={negritas(p)} />)}
       </div>
       <div class="canal__videos">
         <Video />
