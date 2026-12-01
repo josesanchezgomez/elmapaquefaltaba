@@ -541,7 +541,7 @@ export const ACOMPANAMIENTO = {
         pregunta: '¿Cómo puedes ayudarme a transformar lo que estoy viviendo?',
         // v36: más corta, con el enlace al artículo «Lo tengo todo».
         respuesta: [
-          'Mi forma de acompañar nace de mi propia experiencia. Te ayudo a ver qué te mantiene atrapado en lo mismo y qué sientes debajo de lo que haces. Después aprendes a quedarte con eso sin tener que escapar. Desde ahí empiezas a decidir con más libertad. Lo cuento también en [«Por qué lo tienes todo y no eres feliz»](/blog/lo-tengo-todo-y-no-soy-feliz).',
+          'Mi forma de acompañar nace de mi propia experiencia. Te ayudo a ver qué te mantiene atrapado en lo mismo y qué intentas no sentir cada vez que lo repites. Después aprendes a quedarte con eso sin tener que escapar. Desde ahí empiezas a decidir con más libertad. Lo cuento también en [«Por qué lo tienes todo y no eres feliz»](/blog/lo-tengo-todo-y-no-soy-feliz).',
         ],
       },
       {
