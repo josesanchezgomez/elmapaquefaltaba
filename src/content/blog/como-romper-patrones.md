@@ -40,9 +40,9 @@ Haz una prueba con el mensaje de las once y media. Pregúntate para qué lo mand
 
 En la pareja se nota más que en ningún otro sitio. Te atrae lo que te resulta conocido aunque te haga daño. Lo conocido se siente como hogar.
 
-Es un caso muy común. Hay quien siempre acaba con parejas que no terminan de estar. Al principio todo es intenso. Después la otra persona se enfría un poco y empieza la persecución. Más mensajes, más planes y más ganas de agradar. Deja de decir lo que le molesta para no perderla. Cada vez que la otra persona responde siente alivio. Al poco tiempo vuelve a notar distancia y aprieta otra vez.
+A lo mejor llevas años saliendo con la misma persona con distinta cara. Cambia el nombre en el móvil, el bar de la primera cita y el sitio de vacaciones. El guion es el mismo. Las primeras semanas son de película. Luego llegan los mensajes que tardan, los planes que se caen y el «ya hablamos». Ahí empiezas a ir detrás. Te adaptas a sus horarios, a sus planes y a sus amigos. Escuchas sus problemas y se los intentas arreglar. Te conformas con migajas y las celebras como si fueran un banquete. Lo que tú necesitas se queda para el final.
 
-Mira la vuelta completa en esa historia. Lo que incomoda es el miedo a que le dejen. Lo de siempre es perseguir y agradar. El alivio llega con cada respuesta. La factura es que cuanto más aprieta más se aleja la otra persona y menos se valora. Cuando la relación se acaba elige otra pareja que tampoco termina de estar y empieza otra vuelta igual.
+Es como volver a ver la misma serie con otros actores. Ya sabes cómo acaba la temporada y aun así te sientas a verla. Cuanto más das más te pierdes tú. Cuanto más te callas menos caso te hace. Un día se va y te quedas pensando qué hiciste mal si lo diste todo. A los pocos meses empieza otra temporada con otra cara. Parece distinta hasta que llega el primer mensaje que tarda.
 
 Muchos de tus patrones no los inventaste tú. Los viste en casa. La forma de discutir de tus padres, de callarse las cosas o de quererse con condiciones. Nadie te lo explicó con palabras. Lo aprendiste mirando. Por eso cuando aprieta la presión te sale lo que veías. Le levantas la voz a tu hijo como te la levantaban a ti. Te encierras en el silencio como se encerraba tu madre. Te vas a la oficina el sábado como se iba tu padre.
 
