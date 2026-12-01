@@ -40,9 +40,9 @@ Haz una prueba con el mensaje de las once y media. Pregúntate para qué lo mand
 
 En la pareja se nota más que en ningún otro sitio. Te atrae lo que te resulta conocido aunque te haga daño. Lo conocido se siente como hogar.
 
-Yo lo viví así. Con las parejas repetí siempre el mismo patrón. Elegía a alguien al que había que salvar. Mientras hacía de protector y solucionador de sus problemas no tenía que ocuparme de mí. El día que notaba que ya no me necesitaban sentía que no me querían. Ahí empezaban los problemas.
+Es un caso muy común. Hay quien siempre acaba con parejas que no terminan de estar. Al principio todo es intenso. Después la otra persona se enfría un poco y empieza la persecución. Más mensajes, más planes y más ganas de agradar. Deja de decir lo que le molesta para no perderla. Cada vez que la otra persona responde siente alivio. Al poco tiempo vuelve a notar distancia y aprieta otra vez.
 
-Mira la vuelta completa en esa historia. Lo de siempre era salvar. El alivio era sentirme útil. La factura llegaba el día que dejaban de necesitarme. Después venía otra persona y otra vuelta igual.
+Mira la vuelta completa en esa historia. Lo que incomoda es el miedo a que le dejen. Lo de siempre es perseguir y agradar. El alivio llega con cada respuesta. La factura es que cuanto más aprieta más se aleja la otra persona y menos se valora. Cuando la relación se acaba elige otra pareja que tampoco termina de estar y empieza otra vuelta igual.
 
 Muchos de tus patrones no los inventaste tú. Los viste en casa. La forma de discutir de tus padres, de callarse las cosas o de quererse con condiciones. Nadie te lo explicó con palabras. Lo aprendiste mirando. Por eso cuando aprieta la presión te sale lo que veías. Le levantas la voz a tu hijo como te la levantaban a ti. Te encierras en el silencio como se encerraba tu madre. Te vas a la oficina el sábado como se iba tu padre.
 
