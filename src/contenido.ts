@@ -51,7 +51,9 @@ export const HERO = {
   // abrir «Yo fui mi primer caso» (QUIEN_SOY.presentacion).
   // 27/11 noche: José rechaza «Soy Jose, coach emocional.» (dice lo que es, no
   // lo que gana quien llega).
-  antetitulo: 'Soy Jose y te ayudo a volver a ser feliz.',
+  // José, 01/12: «volver a ser feliz» es demasiado genérico; tiene que llevar
+  // «reconstrucción». Elige «…reconstruirte sin tener que tocar fondo».
+  antetitulo: 'Soy Jose y te ayudo a reconstruirte sin tener que tocar fondo.',
   // José, 01/10: la franja de debajo de la portada (con el grupal, ya no solo
   // «individual»). El 1 a 1 sigue con su ficha.
   franja: 'Acompañamiento online.',
