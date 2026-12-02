@@ -960,7 +960,7 @@ export const GRACIAS = {
   titulo: 'Tu mensaje se ha enviado.',
   entrada: 'Lo leeré y te responderé al contacto que has indicado.',
   cuerpo:
-    'Mientras tanto, una sola cosa: la próxima vez que vayas a tapar lo que sea que tapas, para tres segundos antes y fíjate en qué ibas a sentir. No hace falta que hagas nada con eso. Solo verlo.',
+    'Mientras tanto, una sola cosa: la próxima vez que vayas a hacer lo de siempre para no sentir algo, para tres segundos antes y fíjate en qué notas. No hace falta que hagas nada con eso. Solo verlo.',
   firma: 'El mapa está en ti. Y yo te acompaño.',
 };
 
