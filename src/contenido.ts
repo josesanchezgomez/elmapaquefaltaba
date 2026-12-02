@@ -432,7 +432,7 @@ export const ACOMPANAMIENTO = {
   autoridad: {
     titulo: 'No acompaño esto solo porque lo haya estudiado',
     parrafos: [
-      'Durante años fui yo quien intentaba cambiar las consecuencias sin comprender del todo el mecanismo que había debajo.',
+      'Durante años fui yo quien intentaba cambiar las consecuencias sin comprender del todo el mecanismo que las provocaba.',
       'Sé lo que es buscar fuera, repetir una conducta que habías jurado dejar, intentar controlarte y acabar otra vez en el mismo lugar.',
       'Mi experiencia no hace que tu historia sea igual que la mía. Pero sí es una parte esencial de la forma en que escucho y acompaño este trabajo.',
     ],
@@ -888,7 +888,7 @@ export const ESCUELA = {
   parrafos: [
     'Mis vídeos de YouTube son piezas del mapa que me ayudó a transformar mi vida. En ellos comparto lo que aprendí de mi propia experiencia para comprender los mecanismos del ego, dejar de repetir patrones que me hacían daño y aprender a vivir con más consciencia y libertad.',
     '**La escuela nace para reunir esas piezas en un recorrido completo.**',
-    'No solo para entender conceptos, sino para aprender a observar cómo aparecen en tu propia vida: qué activa un patrón, qué emoción hay debajo, qué haces para escapar de ella y qué cambia cuando empiezas a responder desde otro lugar.',
+    'No solo para entender conceptos, sino para aprender a observar cómo aparecen en tu propia vida: qué activa un patrón, qué emoción te empuja a repetirlo, qué haces para escapar de ella y qué cambia cuando empiezas a responder desde otro lugar.',
     'Quiero reunir aquí lo que me ayudó a comprender mis propios mecanismos y todo lo que he ido integrando a través de mi experiencia y de las enseñanzas que forman parte de mi camino.',
     'El contenido y el formato todavía están en preparación. Cuando estén listos, te presentaré el programa completo para que puedas decidir con calma si tiene sentido para ti.',
   ],
