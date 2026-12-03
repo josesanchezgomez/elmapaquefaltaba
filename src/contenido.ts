@@ -432,7 +432,7 @@ export const ACOMPANAMIENTO = {
   autoridad: {
     titulo: 'No acompaño esto solo porque lo haya estudiado',
     parrafos: [
-      'Durante años fui yo quien intentaba cambiar las consecuencias sin comprender del todo el mecanismo que había debajo.',
+      'Durante años fui yo quien intentaba cambiar las consecuencias sin comprender del todo el mecanismo que las provocaba.',
       'Sé lo que es buscar fuera, repetir una conducta que habías jurado dejar, intentar controlarte y acabar otra vez en el mismo lugar.',
       'Mi experiencia no hace que tu historia sea igual que la mía. Pero sí es una parte esencial de la forma en que escucho y acompaño este trabajo.',
     ],
@@ -541,7 +541,7 @@ export const ACOMPANAMIENTO = {
         pregunta: '¿Cómo puedes ayudarme a transformar lo que estoy viviendo?',
         // v36: más corta, con el enlace al artículo «Lo tengo todo».
         respuesta: [
-          'Mi forma de acompañar nace de mi propia experiencia. Te ayudo a ver qué te mantiene atrapado en lo mismo y qué sientes debajo de lo que haces. Después aprendes a quedarte con eso sin tener que escapar. Desde ahí empiezas a decidir con más libertad. Lo cuento también en [«Por qué lo tienes todo y no eres feliz»](/blog/lo-tengo-todo-y-no-soy-feliz).',
+          'Mi forma de acompañar nace de mi propia experiencia. Te ayudo a ver qué te mantiene atrapado en lo mismo y qué intentas no sentir cada vez que lo repites. Después aprendes a quedarte con eso sin tener que escapar. Desde ahí empiezas a decidir con más libertad. Lo cuento también en [«Por qué lo tienes todo y no eres feliz»](/blog/lo-tengo-todo-y-no-soy-feliz).',
         ],
       },
       {
@@ -888,7 +888,7 @@ export const ESCUELA = {
   parrafos: [
     'Mis vídeos de YouTube son piezas del mapa que me ayudó a transformar mi vida. En ellos comparto lo que aprendí de mi propia experiencia para comprender los mecanismos del ego, dejar de repetir patrones que me hacían daño y aprender a vivir con más consciencia y libertad.',
     '**La escuela nace para reunir esas piezas en un recorrido completo.**',
-    'No solo para entender conceptos, sino para aprender a observar cómo aparecen en tu propia vida: qué activa un patrón, qué emoción hay debajo, qué haces para escapar de ella y qué cambia cuando empiezas a responder desde otro lugar.',
+    'No solo para entender conceptos, sino para aprender a observar cómo aparecen en tu propia vida: qué activa un patrón, qué emoción te empuja a repetirlo, qué haces para escapar de ella y qué cambia cuando empiezas a responder desde otro lugar.',
     'Quiero reunir aquí lo que me ayudó a comprender mis propios mecanismos y todo lo que he ido integrando a través de mi experiencia y de las enseñanzas que forman parte de mi camino.',
     'El contenido y el formato todavía están en preparación. Cuando estén listos, te presentaré el programa completo para que puedas decidir con calma si tiene sentido para ti.',
   ],
@@ -960,7 +960,7 @@ export const GRACIAS = {
   titulo: 'Tu mensaje se ha enviado.',
   entrada: 'Lo leeré y te responderé al contacto que has indicado.',
   cuerpo:
-    'Mientras tanto, una sola cosa: la próxima vez que vayas a tapar lo que sea que tapas, para tres segundos antes y fíjate en qué ibas a sentir. No hace falta que hagas nada con eso. Solo verlo.',
+    'Mientras tanto, una sola cosa: la próxima vez que vayas a hacer lo de siempre para no sentir algo, para tres segundos antes y fíjate en qué notas. No hace falta que hagas nada con eso. Solo verlo.',
   firma: 'El mapa está en ti. Y yo te acompaño.',
 };
 
