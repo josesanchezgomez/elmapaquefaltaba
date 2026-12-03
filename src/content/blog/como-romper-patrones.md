@@ -3,8 +3,8 @@ titulo: 'Por qué repites los mismos patrones (y cómo romperlos)'
 tituloSeo: 'Por qué repites patrones y cómo romperlos'
 descripcion: 'Algo te incomoda, haces lo de siempre y te alivia un rato. Después vuelve más fuerte. Por qué repites patrones aunque los entiendas y cómo romperlos.'
 resumen: 'Cambian las personas y los sitios pero la historia se parece demasiado. Te cuento el círculo que te hace repetir lo mismo en la pareja, en el trabajo y con tu familia. También cómo empezar a romperlo.'
-fecha: 2026-12-01
-borrador: true
+fecha: 2026-12-03
+borrador: false
 esquema: circulo
 ---
 
