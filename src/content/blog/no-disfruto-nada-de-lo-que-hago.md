@@ -2,12 +2,12 @@
 titulo: 'No disfruto nada de lo que hago: por qué pasa y cómo recuperar las ganas'
 tituloSeo: 'No disfruto nada de lo que hago: por qué pasa'
 descripcion: 'Haces lo que antes te gustaba y no sientes nada. Por qué dejas de disfrutar aunque tu vida esté en orden y qué hacer para recuperar las ganas.'
-resumen: 'Haces lo que antes te llenaba y ya no sientes nada. Vives en la siguiente meta y nunca en esta. Te cuento por qué pasa y cómo recuperar las ganas.'
+resumen: 'Haces lo que antes te llenaba y ya no sientes nada. Siempre estás pensando en lo siguiente y nunca disfrutas lo de ahora. Te cuento por qué pasa y cómo recuperar las ganas.'
 fecha: 2026-12-09
 borrador: false
 ---
 
-Si no disfrutas nada de lo que haces aunque tu vida esté en orden, lo más probable es que lleves años viviendo en la siguiente meta y nunca en esta. Hay otra razón que se ve menos. Para no sentir lo que te incomoda has ido bajando el volumen de todo. Lo malo dejó de doler. Lo bueno dejó de alegrarte.
+Si no disfrutas nada de lo que haces aunque tu vida esté en orden, lo más probable es que lleves años pensando en lo siguiente que quieres conseguir y sin disfrutar lo que ya tienes. Hay otra razón que se ve menos. Para no sentir lo que te incomoda, has aprendido a no sentir casi nada. Lo malo dejó de doler. Lo bueno dejó de alegrarte.
 
 Es sábado por la mañana. Estás en el parque con tu hija. Ella grita «¡papá, mírame!» desde lo alto del tobogán. Levantas la vista del móvil y dices «muy bien, cariño» sin haberla visto bajar.
 
@@ -39,7 +39,7 @@ Hay algo más. Si de niño aprendiste que el cariño se ganaba haciendo cosas, e
 
 Suele ir con otra frase. «No estoy mal, pero tampoco siento nada». Tiene una explicación.
 
-Llevas años sin dejarte sentir lo incómodo. El cansancio lo apagas con café. La tristeza con trabajo. El miedo con el móvil. La rabia te la tragas para no montar una escena. Cada una de esas cosas funciona un rato. El problema es que no se puede apagar solo una parte. Cuando bajas el volumen de lo que duele también bajas el volumen de lo que alegra. Te quedas en un gris donde nada duele demasiado y nada ilusiona.
+Llevas años sin dejarte sentir lo incómodo. El cansancio lo apagas con café. La tristeza con trabajo. El miedo con el móvil. La rabia te la tragas para no montar una escena. Cada una de esas cosas funciona un rato. El problema es que no puedes elegir qué dejas de sentir. Si apagas lo que duele, también se apaga lo que alegra. Te quedas en un gris donde nada duele demasiado y nada ilusiona.
 
 Quizá ya lo has intentado. Te dijiste que este verano ibas a desconectar y a la semana estabas mirando el correo. Te propusiste disfrutar más y lo convertiste en otra tarea que cumplir. No te falta fuerza de voluntad. El disfrute no se consigue apretando. Aparece cuando dejas de pelearte con lo que sientes.
 
@@ -59,8 +59,8 @@ Estos pasos no te piden cambiar de vida ni sacar horas que no tienes. Te piden e
 
 1. **Cambia tus «no puedo» por «no quiero».** Hazlo con uno al día. «No puedo cenar sin mirar el móvil» pasa a ser «no quiero cenar sin mirar el móvil». Mira qué miedo aparece detrás y déjalo estar un rato.
 2. **Fíjate en lo que haces para no sentir.** El móvil en cada semáforo. La tele de fondo. La copa al llegar o el portátil después de cenar. No hace falta que lo dejes. Basta con que veas el momento en que vas a por ello.
-3. **Deja que aparezca lo incómodo.** Quizá al parar notes tristeza, cansancio o vacío. Quédate con ello unos minutos sin apartarlo ni buscarle explicación. No hagas caso a los pensamientos que lo acompañan. Lo bueno vuelve por el mismo camino por el que se fue lo malo.
-4. **Quítale el brillo a tu próxima meta.** Escribe qué esperas sentir cuando la consigas. Al lado escribe qué tendrás de verdad el día que llegue. Un despacho, una cifra o una casa. Cuando ves la diferencia esa meta deja de robarte lo de hoy.
+3. **Deja que aparezca lo incómodo.** Quizá al parar notes tristeza, cansancio o vacío. Quédate con ello unos minutos sin apartarlo ni buscarle explicación. No hagas caso a los pensamientos que lo acompañan. Cuando vuelves a sentir lo malo, vuelve también lo bueno.
+4. **Quítale el brillo a tu próxima meta.** Escribe qué esperas sentir cuando la consigas. Al lado escribe qué tendrás de verdad el día que llegue. Un despacho, una cifra o una casa. Cuando ves la diferencia, dejas de sacrificar el día de hoy por esa meta.
 5. **Celebra antes de pasar a lo siguiente.** Cuando termines algo, para. Sal a cenar sin hablar del próximo proyecto. Cuéntale a alguien lo que has conseguido y quédate con esa sensación un día entero.
 6. **Empieza por algo pequeño.** No intentes recuperar las ganas de golpe. Suelta una cosa pequeña. La bici del sábado sin mirar el reloj. Diez minutos de parque con el móvil en el bolsillo. Lo grande empieza a moverse cuando has practicado con lo pequeño.
 7. **Acércate a quien ya ha pasado por ahí.** Cuéntale cómo estás a alguien que lo haya vivido y haya salido. Estar cerca de quien ha vuelto a disfrutar te ayuda más que leer sobre ello.
