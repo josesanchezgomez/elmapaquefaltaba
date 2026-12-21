@@ -9,9 +9,9 @@ borrador: false
 
 Para superar una ruptura amorosa de muchos años lo que ayuda es dejar de pelearte con el dolor y mirar qué necesidad tuya cubría esa relación. Después de tantos años no pierdes solo a una persona. Pierdes la vida que teníais y una parte de quien eras. Por eso no se arregla distrayéndote.
 
-Llevabais diez años. Un domingo te dijo que ya no te quería. Te ha dejado de repente o eso te parece a ti. Ahora son las once de la noche de un martes y llegas a un piso que todavía huele a cajas. Coges el móvil para contarle lo que te ha dicho tu jefe y te paras a mitad del gesto. Ya no hay a quién contárselo. Entras en su perfil «solo un momento». A las dos sigues con los ojos abiertos repasando la última discusión. Lo que dijiste. Lo que tenías que haber dicho.
+Llevabais diez años. Un domingo te dijo que ya no te quería. Te ha dejado de repente o eso te parece a ti. Ahora son las once de la noche de un martes. Llegas a casa y la mitad del armario está vacía. Coges el móvil para contarle lo que te ha dicho tu jefe y te paras a mitad del gesto. Ya no hay a quién contárselo. Entras en su perfil «solo un momento». A las dos sigues con los ojos abiertos repasando la última discusión. Lo que dijiste. Lo que tenías que haber dicho.
 
-El viernes te tocan los niños. Los recoges en el portal de la que fue tu casa. Tu ex baja con ellos y te pregunta por la ropa del pequeño con un tono que conoces de memoria. Sonríes delante de ellos. En el coche aprietas el volante.
+El viernes te tocan los niños. Los recoges en el portal de su piso nuevo. Tu ex baja con ellos y te pregunta por la ropa del pequeño con un tono que conoces de memoria. Sonríes delante de ellos. En el coche aprietas el volante.
 
 En el trabajo nadie nota nada. Tus amigos te dicen que ya va siendo hora de pasar página. Tú también piensas que ya deberías estar bien.
 
