@@ -4,6 +4,7 @@ tituloSeo: 'Por qué repites patrones y cómo romperlos'
 descripcion: 'Algo te incomoda, haces lo de siempre y te alivia un rato. Después vuelve más fuerte. Por qué repites patrones aunque los entiendas y cómo romperlos.'
 resumen: 'Cambian las personas y los sitios pero la historia se parece demasiado. Te cuento el círculo que te hace repetir lo mismo en la pareja, en el trabajo y con tu familia. También cómo empezar a romperlo.'
 fecha: 2026-12-03
+actualizado: 2026-12-22
 borrador: false
 esquema: circulo
 ---
@@ -91,4 +92,4 @@ Tus relaciones lo notan antes que tú. Cuando dejas de apretar tu pareja deja de
 
 Ese momento para elegir es lo que te devuelve tu vida. Dejas de sentir que la historia se escribe sola. Empiezas a escribirla tú.
 
-Si te reconoces en esto quizá también te pase lo que cuento en [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz) o en [cómo soltar el control de todo](/blog/como-soltar-el-control). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que viven lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).
+Si te reconoces en esto quizá también te pase lo que cuento en [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz) o en [cómo soltar el control de todo](/blog/como-soltar-el-control). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que están saliendo de lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).

@@ -4,6 +4,7 @@ tituloSeo: 'No puedo desconectar del trabajo (ni quiero)'
 descripcion: 'No puedes desconectar del trabajo y a veces ni quieres. Por qué el trabajo se convierte en tu refugio y qué hacer para descansar de verdad.'
 resumen: 'Sales de trabajar y tu cabeza sigue dentro. Otras veces te quedas un rato más porque en el trabajo estás mejor que en casa. Te cuento por qué pasa y qué puedes hacer.'
 fecha: 2026-11-30
+actualizado: 2026-12-22
 borrador: false
 ---
 
@@ -92,4 +93,4 @@ No trabajas peor. Lo normal es que trabajes mejor porque ya no lo haces desde el
 
 Lo que más cambia está fuera del trabajo. Estás en la cena cuando estás en la cena. Juegas con tu hijo sin mirar el móvil. Tu pareja deja de decirte que estás pero no estás. Duermes. El trabajo deja de ser el sitio donde te escondes. Sigues haciéndolo con ganas y vuelves a casa con ganas de estar en ella.
 
-Si te reconoces en esto quizá también te pase lo que cuento en [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz). Si lo que más te cuesta es dejar de tenerlo todo bajo control, sigue con [cómo soltar el control](/blog/como-soltar-el-control). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que viven lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).
+Si te reconoces en esto quizá también te pase lo que cuento en [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz). Si lo que más te cuesta es dejar de tenerlo todo bajo control, sigue con [cómo soltar el control](/blog/como-soltar-el-control). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que están saliendo de lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).

@@ -4,6 +4,7 @@ tituloSeo: 'Lo tengo todo y no soy feliz: por qué pasa'
 descripcion: 'Tienes trabajo, casa y gente que te quiere. Aun así algo se apaga por dentro. Por qué conseguir lo siguiente no lo arregla y qué puedes hacer hoy.'
 resumen: 'Por fuera todo está en orden y por dentro algo se apaga. No te falta nada y aun así no estás bien. Te cuento por qué pasa y qué puedes hacer.'
 fecha: 2026-11-25
+actualizado: 2026-12-22
 borrador: false
 ---
 
@@ -60,4 +61,4 @@ Primero valoras lo que tienes. Después lo que haces. Con el tiempo empiezas a v
 
 No dejas de trabajar ni de tener metas. Lo que cambia es para qué las persigues. Ya no las necesitas para dejar de sentir. Por eso empiezas a disfrutar de lo que te costó tanto conseguir.
 
-Si lo que te pasa es que no consigues desconectar del trabajo, te lo cuento en [por qué no puedes desconectar del trabajo](/blog/no-puedo-desconectar-del-trabajo). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que viven lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).
+Si lo que te pasa es que no consigues desconectar del trabajo, te lo cuento en [por qué no puedes desconectar del trabajo](/blog/no-puedo-desconectar-del-trabajo). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que están saliendo de lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).
