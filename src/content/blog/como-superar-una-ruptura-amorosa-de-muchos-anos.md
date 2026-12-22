@@ -4,6 +4,7 @@ tituloSeo: 'Cómo superar una ruptura amorosa de muchos años'
 descripcion: 'Tras muchos años juntos no solo pierdes a tu pareja. Pierdes una parte de ti. Por qué no dejas de pensar en tu ex y cómo empezar a superarlo.'
 resumen: 'Después de muchos años juntos no solo se va una persona. Se va la vida que teníais y una parte de quien eras. Te cuento por qué duele tanto, por qué no dejas de pensar en tu ex y qué puedes hacer.'
 fecha: 2026-12-21
+actualizado: 2026-12-22
 borrador: false
 ---
 
@@ -100,4 +101,4 @@ Aguantar no es lo mismo que aceptar. Aguantar es decirte «no me gusta pero teng
 
 Cuando atraviesas una ruptura larga sales de ella conociéndote mejor. Sabes qué buscabas en la otra persona y qué repetías sin darte cuenta. Si llega otra relación ya no la eliges desde el miedo a estar solo.
 
-Si te reconoces en esto quizá también te ayude leer [por qué repites los mismos patrones](/blog/como-romper-patrones) o [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que viven lo mismo, puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).
+Si te reconoces en esto quizá también te ayude leer [por qué repites los mismos patrones](/blog/como-romper-patrones) o [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que están saliendo de lo mismo, puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).

@@ -4,6 +4,7 @@ tituloSeo: 'No disfruto nada de lo que hago: por qué pasa'
 descripcion: 'Haces lo que antes te gustaba y no sientes nada. Por qué dejas de disfrutar aunque tu vida esté en orden y qué hacer para recuperar las ganas.'
 resumen: 'Haces lo que antes te llenaba y ya no sientes nada. Siempre estás pensando en lo siguiente y nunca disfrutas lo de ahora. Te cuento por qué pasa y cómo recuperar las ganas.'
 fecha: 2026-12-09
+actualizado: 2026-12-22
 borrador: false
 ---
 
@@ -82,4 +83,4 @@ Sigues teniendo metas. Lo que cambia es que ya no les pides que te hagan sentir 
 
 Un sábado tu hija vuelve a gritar «¡papá, mírame!» desde el tobogán. Esta vez la ves bajar.
 
-Si te reconoces en esto quizá también te pase lo que cuento en [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que viven lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).
+Si te reconoces en esto quizá también te pase lo que cuento en [por qué lo tienes todo y no eres feliz](/blog/lo-tengo-todo-y-no-soy-feliz). Con entenderlo no siempre basta. Si lo entiendes y sigues igual, eso es lo que trabajo en el [acompañamiento 1 a 1](/acompanamiento-1-a-1). Si prefieres hacerlo con otras personas que están saliendo de lo mismo, también puedes trabajarlo en el [acompañamiento grupal](/acompanamiento-grupal). Si antes quieres escuchar cómo lo viven otros, puedes entrar en la [comunidad de WhatsApp](/comunidad).
