@@ -17,6 +17,8 @@ Otras veces ni siquiera te pesa. El viernes la oficina se vacía y tú te quedas
 
 Te repites que es una época. Que cuando cierres este proyecto vas a parar. Llevas años diciéndolo.
 
+Detrás de esa frase suele haber una promesa. El día que cierres el proyecto o llegue el ascenso vas a estar tranquilo. Llega el día y la calma dura poco. Enseguida aparece la meta siguiente. Por mucho que consigas fuera sigues notando que algo te falta por dentro. Esa sensación no se llena con más logros.
+
 ## Por qué no puedo desconectar del trabajo
 
 Lo normal es pensar que el problema son las horas. Que si tuvieras menos carga podrías desconectar. Mucha gente cambia de trabajo, reduce la jornada o se va de vacaciones largas y la cabeza sigue igual. El problema no está en la agenda.
@@ -27,9 +29,11 @@ Cuando paras se abre un hueco. Lo que aparece en ese hueco es lo que llevas tiem
 
 ## A veces no quiero desconectar del trabajo
 
-Hay días en que no es que no puedas. Es que no quieres. Ese rato de más en la oficina no te pesa. El sábado por la mañana abres el portátil antes de que se despierte nadie y lo sientes como un alivio.
+Hay días en que directamente no quieres desconectar. Ese rato de más en la oficina no te pesa. El sábado por la mañana abres el portátil antes de que se despierte nadie y lo sientes como un alivio.
 
 En el trabajo sabes quién eres. Eres el que resuelve, el que cumple y el que puede con todo. Los problemas tienen un plan y cuando los sacas adelante alguien lo nota. En casa las cosas no funcionan así. Tu hijo no te cuenta nada. Tu pareja y tú lleváis meses hablando solo de horarios y de recados. Ahí no hay plan que valga y nadie te aplaude por estar. Sin darte cuenta el trabajo se convierte en tu refugio.
+
+Con los años has aprendido a valer por lo que haces. Cada cosa que sacas adelante te da un rato de orgullo. Ese orgullo necesita que alguien lo vea para sostenerse. Por eso en casa te sientes de más cuando no tienes nada que resolver. Lo que vales no depende de lo que produces. Cuando lo notas por dentro sigues trabajando con ganas. Lo haces por gusto. Ya no necesitas el aplauso para estar tranquilo.
 
 Por eso cuesta tanto quedarse quieto. A mucha gente le da miedo un rato a solas consigo misma sin nada que hacer. Enciende la tele nada más llegar o coge el móvil en cuanto hay un silencio. El trabajo cumple la misma función y además te da prestigio.
 
@@ -47,31 +51,37 @@ Hay tres formas de no sentir lo que te incomoda. Puedes aguantarlo y hacer como 
 
 ## Cómo desconectar del trabajo al llegar a casa
 
-Llegas a casa y el cuerpo está en el salón pero la cabeza sigue en la oficina. Muchas veces lo único que consigue cortar es algo de fuera. Una copa, la tele de fondo, el móvil hasta tarde o picar algo en la cocina sin hambre. Eso no te desconecta. Solo cambia un ruido por otro.
+Llegas a casa y el cuerpo está en el salón pero la cabeza sigue en la oficina. Muchas veces lo único que consigue sacarte de la oficina es algo de fuera. Una copa, la tele de fondo, el móvil hasta tarde o picar algo en la cocina sin hambre. Eso no te desconecta. Solo cambia un ruido por otro.
 
 Desconectar de verdad es dejar de huir durante un rato. Por eso al principio no sienta bien. Cuando paras empiezas a notar todo lo que el trabajo no te dejaba sentir. Si no sabes que va a pasar, vuelves corriendo al correo.
 
 ## No puedo dormir pensando en el trabajo
 
-Por la noche ya no tienes nada con qué distraerte. No hay reuniones ni mensajes. Tu cabeza aprovecha y pone encima de la mesa todo lo pendiente. Lo que de verdad te mantiene despierto no es la lista de pendientes. Es el miedo a no estar a la altura.
+Por la noche ya no tienes nada con qué distraerte. No hay reuniones ni mensajes. Tu cabeza aprovecha y pone encima de la mesa todo lo pendiente. Lo que te mantiene despierto es el miedo a no estar a la altura. La lista de pendientes solo le pone palabras.
 
-Si te despiertas y empiezas a repasar, no pelees con los pensamientos. Fíjate en qué sientes en el cuerpo mientras piensas. Casi siempre hay una tensión en el pecho o en el estómago. Quédate con esa sensación sin hacer nada con ella. Los pensamientos se calman cuando dejas de alimentar el miedo que los mueve.
+Ayuda mucho cerrar el día antes de meterte en la cama. Siéntate unos minutos. Repasa qué te ha removido hoy. Una conversación, un correo o una cara en una reunión. Deja que cada cosa se sienta un momento sin hacer nada con ella. Lo que sueltas antes de dormir ya no te espera a las tres de la mañana.
+
+Si te despiertas y empiezas a repasar, no pelees con los pensamientos. Fíjate en qué sientes en el cuerpo mientras piensas. Casi siempre hay una tensión en el pecho o en el estómago. Quédate con esa sensación sin hacer nada con ella. Los pensamientos se calman cuando dejas de resistirte al miedo que los mueve.
 
 ## Desconectar del trabajo en vacaciones
 
 Muchos directivos no consiguen desconectar ni en vacaciones. Buscan a escondidas la forma de volver al trabajo. Revisan el correo en el baño o se inventan una llamada urgente. Si te pasa, piensa que tu empresa aguantaría una semana sin ti. Lo difícil es que tú aguantes una semana sin el trabajo.
 
-Los primeros días de vacaciones suelen ser los peores. Aparece un vacío raro y una inquietud que no sabes explicar. Es la señal de que estás empezando a parar. Si aguantas esos días sin volver al correo, el descanso llega.
+Los primeros días de vacaciones suelen ser los peores. Aparece un vacío raro y una inquietud que no sabes explicar. Es la señal de que estás empezando a parar.
+
+Muchas veces llega también culpa. Una voz te dice que deberías estar haciendo algo útil. Esa voz te acompaña hagas lo que hagas. Ni el trabajo terminado la calla. Puedes oírla sin obedecerla. El cuerpo también necesita salir de la alerta. Lleva meses funcionando con prisa. Cuando por fin para salen el cansancio y los dolores que la prisa no te dejaba notar. Por eso hay gente que se encuentra peor el sábado que el martes.
+
+Si en esos días dejas que la inquietud esté ahí sin huir al correo, se va gastando sola. Después llega el descanso.
 
 ## Cómo desconectar mentalmente del trabajo, paso a paso
 
 Estos pasos se hacen sin trabajar menos. Solo te piden que dejes de usar el trabajo para no sentir.
 
 1. **Fíjate en el momento en que vuelves al trabajo sin que nadie te lo pida.** Mirar el correo en la cena, quedarte cuando ya se ha ido todo el mundo, coger el portátil el domingo. No hace falta que dejes de hacerlo. Basta con que te des cuenta.
-2. **Pregúntate para qué lo haces.** Sigue preguntando hasta llegar a lo que sientes. Casi siempre aparece miedo a fallar, miedo a quedar mal o cansancio que no te permites. Si es uno de esos días en que no quieres desconectar, pregúntate también qué te espera en casa que prefieres no mirar.
-3. **Quédate con lo que sientes.** Déjalo estar sin pelearte con ello. No hagas caso a los pensamientos que lo acompañan. Si no lo alimentas se va gastando solo.
-4. **Pon un final a la jornada.** Un gesto sencillo que marque que el trabajo ha terminado. Cerrar el portátil y guardarlo, cambiarte de ropa o dar un paseo corto. Lo importante es que el cuerpo entienda que ya no hace falta estar en guardia.
-5. **Cambia el «tengo que» por el «prefiero».** Prefiero dejar esto cerrado hoy. Si no lo cierro no pasa nada grave. Cuando sueltas la exigencia el trabajo sigue saliendo y tú dejas de jugarte la tranquilidad en cada tarea.
+2. **Pregúntate para qué lo haces.** Sigue preguntando hasta llegar a lo que sientes. Cuando llegues deja de preguntar. Casi siempre aparece miedo a fallar, miedo a quedar mal, culpa por no estar haciendo algo útil o cansancio que no te permites. Si es uno de esos días en que no quieres desconectar, pregúntate también qué te espera en casa que prefieres no mirar.
+3. **Quédate con lo que sientes.** Déjalo estar sin pelearte con ello. No hagas caso a los pensamientos que lo acompañan. Si dejas de resistirte se va gastando solo.
+4. **Pon un final a la jornada.** Un gesto sencillo que marque que el trabajo ha terminado. Cerrar el portátil y guardarlo, cambiarte de ropa o dar un paseo corto. Sirve para que el cuerpo entienda que ya no hace falta estar en guardia.
+5. **Cambia el «tengo que» por el «prefiero».** Prefiero dejar esto cerrado hoy. Si no lo cierro no pasa nada grave. Muchos llevamos dentro la idea de que solo merecemos lo que nos cuesta sufrimiento. Esa idea empuja a apretar siempre un poco más. Mírala de frente. Lo que consigues sin angustia vale lo mismo. Cuando sueltas la exigencia el trabajo sigue saliendo y tú dejas de jugarte la tranquilidad en cada tarea.
 6. **Empieza por un rato pequeño.** Una cena sin el móvil en la mesa. Una tarde de domingo sin abrir el correo. Lo que aparezca en ese rato es justo lo que necesitas mirar.
 
 Al principio tu cabeza te dirá que es peligroso. Que algo se te va a escapar. Es normal. Lleva años convencida de que estar alerta es lo que te mantiene a salvo.
