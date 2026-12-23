@@ -17,7 +17,7 @@ El domingo por la noche estás cansado. No sabes muy bien de qué. Llevas meses 
 
 ## Por qué me preocupo por los problemas de los demás
 
-Querer a la gente y estar a su lado es sano. Preocuparte por ella ya es miedo. La cosa cambia del todo cuando los problemas de los demás te quitan el sueño más que los tuyos. Cuando ves una solución para la vida de todos y para la tuya no. Cuando alguien te cuenta algo y sientes que tienes que arreglarlo tú.
+Querer a la gente y estar a su lado es sano. Preocuparte por ella ya es miedo. La cosa cambia cuando los problemas de los demás te quitan el sueño más que los tuyos. Ves una solución para la vida de todos menos para la tuya. Alguien te cuenta algo y sientes que tienes que arreglarlo tú.
 
 Los problemas de otros tienen una ventaja. No duelen igual. Puedes verlos desde fuera, pensar con calma y dar un buen consejo. Con lo tuyo no pasa eso. Lo tuyo te toca algo que no quieres sentir. Por eso la cabeza se va tan a gusto a la vida de los demás. Es un sitio donde te sientes capaz.
 
@@ -27,9 +27,9 @@ Haz una prueba. La próxima vez que te lances a resolver lo de alguien pregúnta
 
 Se le llama síndrome del salvador o complejo de salvador. Es la necesidad de rescatar a los demás aunque no te lo pidan. Sientes que si no lo haces tú nadie lo hará. Sientes también que si no lo haces algo malo va a pasar.
 
-Casi siempre empieza en la infancia. Quizá en tu casa había alguien que sufría y aprendiste a estar pendiente de él. Quizá el cariño llegaba cuando eras útil y aprendiste a ser útil. Quizá cuidar a los demás era la forma de que no hubiera gritos y aprendiste a adelantarte a los problemas. A esa edad te sirvió para sentirte seguro. Hoy sale solo aunque ya no te haga falta.
+Casi siempre empieza en la infancia. Quizá en tu casa había alguien que sufría y aprendiste a estar pendiente de él. O el cariño llegaba cuando eras útil y aprendiste a ser útil. O cuidar a los demás era la forma de que no hubiera gritos en casa. A esa edad te sirvió para sentirte seguro. Hoy sale solo aunque ya no te haga falta.
 
-Lo aprendiste cuando eras demasiado pequeño para elegir. Es un programa que se te quedó grabado. Tú no eres ese programa. Por eso se puede soltar.
+Lo aprendiste cuando eras demasiado pequeño para elegir. Se te quedó grabado como un programa que se pone en marcha solo. Tú no eres ese programa. Lo que se aprende se puede soltar.
 
 ## La película que te cuentas cuando salvas a alguien
 
@@ -51,11 +51,11 @@ Nadie repite algo que no le da nada. Ser el salvador también te da cosas aunque
 
 Te da un lugar. Eres el que siempre está. El fuerte. El que sabe qué hacer. Te da la sensación de ser bueno. Te da control, porque mientras arreglas lo de otro sientes que algo depende de ti. Te ahorra mirar tu propia vida.
 
-Detrás casi siempre hay miedo. Miedo a que no te quieran si no eres necesario. Miedo a quedarte solo. Miedo a lo que sentirías si un día no tuvieras a nadie a quien ayudar.
+Detrás casi siempre hay miedo. Miedo a que no te quieran si no eres necesario y a quedarte solo. También a lo que sentirías si un día no tuvieras a nadie a quien ayudar.
 
 Ese miedo nace de una sensación muy antigua. La de no valer lo bastante por ti mismo. Ser necesario la compensa. Mientras alguien te necesita te sientes importante. Cuando nadie te necesita vuelve esa sensación de no valer. Por eso cuesta tanto parar.
 
-Hay un premio más escondido. Cuando das tanto también esperas algo a cambio aunque no lo digas. Esperas agradecimiento. Esperas que te quieran por ello. Por eso aparece el reproche cuando no llega. Lo que parecía un regalo era un pago a plazos.
+Cuando das tanto también esperas algo a cambio aunque no lo digas. Esperas agradecimiento. Esperas que te quieran por ello. Cuando no llega aparece el reproche. Lo que parecía un regalo era un pago a plazos.
 
 Hay otra ganancia que cuesta más reconocer. Una parte de ti disfruta siendo el que lo da todo. Te sientes un poco por encima de los demás. Cuando no te lo agradecen tienes razón. Tú eres el bueno de la historia y ellos los desagradecidos. Esa pequeña satisfacción secreta es lo que hace que la película vuelva a empezar.
 
@@ -65,7 +65,7 @@ En la pareja se nota más que en ningún sitio. Quizá te atraen personas a las 
 
 El problema llega después. Si la otra persona empieza a estar bien te sientes de más. Si no mejora te enfadas porque no hace lo que le dices. En los dos casos la relación gira alrededor de su problema y no queda sitio para lo que tú necesitas.
 
-El otro también lo nota. Que le salves todo el rato le dice que no le ves capaz. También nota lo que esperas de él aunque no lo digas. Siente la presión de tus consejos. Nadie soporta bien esa presión. Por eso se resiste. Por eso tantas veces no hace lo que le dices. Muchas veces la persona a la que más ayudas es la que más se aleja.
+El otro también lo nota. Que le salves todo el rato le dice que no le ves capaz. También nota lo que esperas de él aunque no lo digas. Siente la presión de tus consejos. Nadie soporta bien esa presión. Se resiste. Muchas veces no hace lo que le dices justo por eso. Al final la persona a la que más ayudas suele ser la que más se aleja.
 
 ## El síndrome del salvador cansado
 
@@ -75,7 +75,7 @@ Ese cansancio viene menos de la cantidad de cosas que haces que de hacerlas para
 
 ## Cómo dejar de cargar con los problemas de los demás, paso a paso
 
-Para salir de ahí no hace falta dejar de ayudar. Hace falta dejar de usar a los demás para no mirarte.
+Para salir de ahí puedes seguir ayudando. Lo que dejas de hacer es usar a los demás para no mirarte.
 
 1. **Fíjate en el momento en que saltas.** Ese segundo en que alguien te cuenta algo y ya estás buscando la solución. Nadie te ha pedido nada todavía. Basta con que te des cuenta.
 2. **Pregúntate para qué lo haces.** ¿Para que me quieran? ¿Para quedarme tranquilo? ¿Para no pensar en lo mío? Sigue preguntando hasta llegar a lo que sientes. Cuando llegues deja de preguntar.
