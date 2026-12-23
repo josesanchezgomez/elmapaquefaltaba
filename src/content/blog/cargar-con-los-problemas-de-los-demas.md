@@ -1,6 +1,6 @@
 ---
 titulo: 'Por qué cargas con los problemas de los demás (y qué dejas de mirar en tu vida)'
-tituloSeo: 'Por qué cargas con los problemas de los demás'
+tituloSeo: 'Síndrome del salvador: por qué cargas con todo'
 descripcion: 'Te haces cargo de los problemas de todos y los tuyos esperan. Qué es el síndrome del salvador, de dónde viene y cómo dejar de cargar con lo de otros.'
 resumen: 'Siempre estás para todos. Resuelves, aconsejas, prestas y escuchas hasta las tantas. Mientras tanto lo tuyo espera. Te cuento de dónde viene, qué película te cuentas mientras salvas a otros y cómo salir de ahí.'
 fecha: 2026-12-23
@@ -19,15 +19,15 @@ El domingo por la noche estás cansado. No sabes muy bien de qué. Llevas meses 
 
 Querer a la gente y estar a su lado es sano. Preocuparte por ella ya es miedo. La cosa cambia cuando los problemas de los demás te quitan el sueño más que los tuyos. Ves una solución para la vida de todos menos para la tuya. Alguien te cuenta algo y sientes que tienes que arreglarlo tú.
 
-Los problemas de otros tienen una ventaja. No duelen igual. Puedes verlos desde fuera, pensar con calma y dar un buen consejo. Con lo tuyo no pasa eso. Lo tuyo te toca algo que no quieres sentir. Por eso la cabeza se va tan a gusto a la vida de los demás. Es un sitio donde te sientes capaz.
+Los problemas de otros tienen una ventaja. No duelen igual. Puedes verlos desde fuera, pensar con calma y dar un buen consejo. Con lo tuyo no pasa eso. Lo tuyo te toca algo que no quieres sentir. Por eso la cabeza se va tan a gusto a la vida de los demás. Es un sitio donde te sientes capaz. Si alguna vez te has preguntado por qué sientes la necesidad de ayudar a los demás todo el rato, la respuesta casi nunca está en ellos.
 
 Haz una prueba. La próxima vez que te lances a resolver lo de alguien pregúntate qué estarías pensando si esa persona no te hubiera escrito. Casi siempre aparece algo tuyo que llevas tiempo apartando.
 
-## De dónde viene el síndrome del salvador
+## Las causas del síndrome del salvador
 
 Se le llama síndrome del salvador o complejo de salvador. Es la necesidad de rescatar a los demás aunque no te lo pidan. Sientes que si no lo haces tú nadie lo hará. Sientes también que si no lo haces algo malo va a pasar.
 
-Casi siempre empieza en la infancia. Quizá en tu casa había alguien que sufría y aprendiste a estar pendiente de él. O el cariño llegaba cuando eras útil y aprendiste a ser útil. O cuidar a los demás era la forma de que no hubiera gritos en casa. A esa edad te sirvió para sentirte seguro. Hoy sale solo aunque ya no te haga falta.
+Casi siempre viene de la infancia. Quizá en tu casa había alguien que sufría y aprendiste a estar pendiente de él. O el cariño llegaba cuando eras útil y aprendiste a ser útil. O cuidar a los demás era la forma de que no hubiera gritos en casa. A esa edad te sirvió para sentirte seguro. Hoy sale solo aunque ya no te haga falta.
 
 Lo aprendiste cuando eras demasiado pequeño para elegir. Se te quedó grabado como un programa que se pone en marcha solo. Tú no eres ese programa. Lo que se aprende se puede soltar.
 
