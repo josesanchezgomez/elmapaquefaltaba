@@ -3,8 +3,8 @@ titulo: 'Por qué cargas con los problemas de los demás (y qué dejas de mirar 
 tituloSeo: 'Síndrome del salvador: por qué cargas con todo'
 descripcion: 'Te haces cargo de los problemas de todos y los tuyos esperan. Qué es el síndrome del salvador, de dónde viene y cómo dejar de cargar con lo de otros.'
 resumen: 'Siempre estás para todos. Resuelves, aconsejas, prestas y escuchas hasta las tantas. Mientras tanto lo tuyo espera. Te cuento de dónde viene, qué película te cuentas mientras salvas a otros y cómo salir de ahí.'
-fecha: 2026-12-23
-borrador: true
+fecha: 2026-12-25
+borrador: false
 ---
 
 Cargas con los problemas de los demás porque mientras te ocupas de lo de otros no tienes que mirar lo tuyo. Ayudar te hace sentir útil y querido. También te aparta un rato de lo que te pesa por dentro. Por eso cuesta tanto dejar de hacerlo aunque acabes agotado.
